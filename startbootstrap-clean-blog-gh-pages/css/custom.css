@@ -75,6 +75,29 @@ header.masthead.resume-masthead {
     line-height: 1.8;
 }
 
+.basketball-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    margin-top: 0.5rem;
+    border-radius: 0.3rem;
+    padding: 0.75rem 1rem;
+    background: #173b32;
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.basketball-cta:hover {
+    background: #275748;
+    color: #fff;
+}
+
+.basketball-cta:focus-visible {
+    outline: 3px solid #52705f;
+    outline-offset: 3px;
+}
+
 .resume-section {
     padding: 4.25rem 0;
 }

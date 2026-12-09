@@ -374,6 +374,20 @@ h2 {
     color: white;
 }
 
+.site-footer .resume-button {
+    display: inline-block;
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    border-radius: 999px;
+    padding: 8px 15px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.site-footer .resume-button:hover {
+    background: rgba(255, 255, 255, 0.12);
+    text-decoration: none;
+}
+
 @media (max-width: 700px) {
     .court-header {
         min-height: 640px;
